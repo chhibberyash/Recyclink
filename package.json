@@ -12,8 +12,8 @@
   "dependencies": {
     "@supabase/supabase-js": "^2.112.4",
     "canvas-confetti": "^1.9.4",
+    "html5-qrcode": "^2.3.8",
     "jspdf": "^4.2.1",
-    "leaflet": "^1.9.4",
     "lucide-react": "^1.35.0",
     "qrcode": "^1.5.4",
     "react": "^19.2.8",
